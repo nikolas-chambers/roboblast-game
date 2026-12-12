@@ -20,6 +20,7 @@ config/icon="res://icon.png"
 
 FullScreenHandler="*res://autoloads/full_screen_handler.gd"
 CameraMode="*uid://mrx8xip3m3rb"
+MobileControls="*res://mobile_controls.gd"
 
 [display]
 
@@ -27,10 +28,15 @@ window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep_height"
+window/handheld/orientation=0
 
 [dotnet]
 
 project/assembly_name="TPS Demo"
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=false
 
 [input]
 
